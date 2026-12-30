@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self'; font-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>MenuDeck: one-tap shortcuts to deep phone settings</title>
+<meta name="description" content="A free Android app that puts buried settings menus on your home screen, each as its own icon. Made for Samsung Galaxy phones.">
+<meta name="theme-color" content="#103b34">
+<meta property="og:title" content="MenuDeck">
+<meta property="og:description" content="Puts buried settings menus on your home screen, one tap each. Free for Android.">
+<meta property="og:image" content="https://831builds.github.io/menudeck/img/share.jpg">
+<meta property="og:url" content="https://831builds.github.io/menudeck/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://831builds.github.io/header.css">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="home831" href="https://831builds.github.io/">831Builds</a>
+<header class="band top">
+  <nav><a href="#how">How it works</a><a href="#install">Install</a><a href="#safe">Is it safe?</a></nav>
+  <div class="hero">
+    <div class="intro">
+      <h1>MenuDeck</h1>
+      <p>Some phone settings are buried menus deep. MenuDeck puts them on your home screen, so each one opens like an app.</p>
+      <a class="get" href="MenuDeck.apk" download>Download for Android</a>
+      <p class="small">Free. <span id="version">Always the newest version.</span><br>Made for Samsung Galaxy phones, on Android 12 or newer.</p>
+    </div>
+    <div class="demo">
+      <div class="phone">
+        <div class="screen" id="home">
+          <p class="clock" aria-hidden="true">10:24</p>
+          <div class="icons">
+            <button type="button" class="blue" data-way="Settings, Connections, SIM manager"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.99 4c0-1.1-.89-2-1.99-2h-7.17c-.53 0-1.04.21-1.42.59L4.59 7.41C4.21 7.79 4 8.3 4 8.83V20c0 1.1.9 2 2 2h12.01c1.1 0 1.99-.9 1.99-2l-.01-16zM8 19c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm8 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-8-4c-.55 0-1-.45-1-1v-2c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1zm4 4c-.55 0-1-.45-1-1v-2c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1zm0-6c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm4 2c-.55 0-1-.45-1-1v-2c0-.55.45-1 1-1s1 .45 1 1v2c0 .55-.45 1-1 1z"/></svg></i>SIM manager</button>
+            <button type="button" class="black" data-way="Settings, Developer options, a long scroll, Wireless debugging"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16c0 3.87 3.13 7 7 7s7-3.13 7-7v-4H5v4zM16.12 4.37l2.1-2.1-.82-.83-2.3 2.31C14.16 3.28 13.12 3 12 3s-2.16.28-3.09.75L6.6 1.44l-.82.83 2.1 2.1C6.14 5.64 5 7.68 5 10v1h14v-1c0-2.32-1.14-4.36-2.88-5.63zM9 9c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm6 0c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1z"/></svg></i>Wi-Fi debug</button>
+            <button type="button" class="red" data-say="Android asks before every recording. Tap the icon again to stop."><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l2.29 2.29c.63.63 1.71.18 1.71-.71V8.91c0-.89-1.08-1.34-1.71-.71L17 10.5z"/></svg></i>Record</button>
+            <button type="button" class="blue" data-way="Settings, Connections, Mobile networks, Access Point Names"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 13H5c-1.1 0-2 .9-2 2v4c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-4c0-1.1-.9-2-2-2zM7 19c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zM19 3H5c-1.1 0-2 .9-2 2v4c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM7 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></i>APN</button>
+            <button type="button" class="blue" data-way="Settings, Connections, Mobile hotspot and tethering, Mobile hotspot"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm6 2a6 6 0 0 0-6.75-5.95c-2.62.32-4.78 2.41-5.18 5.02-.33 2.15.49 4.11 1.93 5.4.48.43 1.23.33 1.56-.23l.01-.01c.24-.42.14-.93-.22-1.26a3.997 3.997 0 0 1-1.22-3.94 3.954 3.954 0 0 1 2.9-2.91A3.999 3.999 0 0 1 16 13c0 1.18-.52 2.23-1.33 2.96-.36.32-.47.84-.23 1.26l.01.01c.31.53 1.03.69 1.5.28A5.996 5.996 0 0 0 18 13zm-7.17-9.93c-4.62.52-8.35 4.33-8.78 8.96a9.966 9.966 0 0 0 4.02 9.01c.48.35 1.16.2 1.46-.31.25-.43.14-.99-.26-1.29-2.28-1.69-3.65-4.55-3.16-7.7.54-3.5 3.46-6.29 6.98-6.68C15.91 4.51 20 8.28 20 13c0 2.65-1.29 4.98-3.27 6.44-.4.3-.51.85-.26 1.29.3.52.98.66 1.46.31A9.96 9.96 0 0 0 22 13c0-5.91-5.13-10.62-11.17-9.93z"/></svg></i>Hotspot</button>
+            <button type="button" class="violet" data-way="Settings, Display, Motion smoothness"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.46 10a1 1 0 0 0-.07 1 7.55 7.55 0 0 1 .52 1.81 8 8 0 0 1-.69 4.73 1 1 0 0 1-.89.53H5.68a1 1 0 0 1-.89-.54A8 8 0 0 1 13 6.06a7.69 7.69 0 0 1 2.11.56 1 1 0 0 0 1-.07 1 1 0 0 0-.17-1.76A10 10 0 0 0 3.35 19a2 2 0 0 0 1.72 1h13.85a2 2 0 0 0 1.74-1 10 10 0 0 0 .55-8.89 1 1 0 0 0-1.75-.11z"/><path d="M10.59 12.59a2 2 0 0 0 2.83 2.83l5.66-8.49z"/></svg></i>120 Hz</button>
+          </div>
+        </div>
+        <div class="screen menu" id="menu" hidden>
+          <button type="button" id="back"><span aria-hidden="true">&larr;</span> Home</button>
+          <h2 id="name" tabindex="-1"></h2>
+          <div class="rows" id="rows" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p id="ask"></p>
+        </div>
+      </div>
+      <p class="tip" id="tip" role="status">Try it: tap an icon. This is a sketch, and the real ones open your phone's own menus.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="how">
+  <h2>Find it, try it, pin it</h2>
+  <div class="how">
+    <img src="img/app.png" width="540" height="900" loading="lazy" alt="The app: a search box on top, then a list of menus such as Screen recorder, SIM manager, Wireless debugging and Wi-Fi">
+    <ol>
+      <li><h3>Search in plain words</h3><p>Type SIM, battery or 120hz. There are over 100 ready-made menus, and it only shows the ones your phone can open.</p></li>
+      <li><h3>Tap Try it</h3><p>See where it lands before you keep it.</p></li>
+      <li><h3>Add it to your home screen</h3><p>Pick a name, a symbol and a color. From then on it's one tap.</p></li>
+    </ol>
+  </div>
+  <p class="note">There's a one-tap screen recorder too, with phone sound and your microphone if you want them.</p>
+</section>
+
+<section class="band dark" id="install">
+  <h2>Put it on your phone</h2>
+  <ol class="steps">
+    <li><b>Tap Download for Android</b> on your phone, then open the file.</li>
+    <li><b>Android will warn you</b>, because the app isn't from the Play Store. If you downloaded it from this page, allow your browser to install it. You can turn that back off afterward. If you're not sure, don't install it.</li>
+    <li><b>Open MenuDeck and tap Turn on automatic updates.</b> It's one switch, once. After that new versions install by themselves.</li>
+  </ol>
+  <p class="note">Galaxy phones have a setting called Auto Blocker that stops every app from outside the app stores, updates included. MenuDeck can't install while it's on. It protects you from other apps too, so turning it off is your call.</p>
+  <details id="check" hidden>
+    <summary>Check that your download is genuine</summary>
+    <p>On a computer, the SHA-256 fingerprint of <span id="which">this version</span> should be:</p>
+    <pre id="sha"></pre>
+  </details>
+</section>
+
+<section class="band pale" id="safe">
+  <h2>What it can and can't do</h2>
+  <div class="cols">
+    <div><h3>Privacy and safety</h3><ul>
+      <li>No accounts, ads or tracking.</li>
+      <li>It goes online for one thing: looking for a newer version of itself on GitHub. Like any website, GitHub can see your internet address.</li>
+      <li>It reads which apps and settings pages your phone has, to know what it can open. That list stays on your phone.</li>
+      <li>Every update is signed. If the file was changed by anyone else, MenuDeck and Android both refuse it.</li>
+      <li>Recording only starts after you say yes to Android's own question. Videos are saved to your Gallery and sent nowhere.</li>
+      <li>Anything on your screen ends up in a recording, notifications included.</li>
+    </ul></div>
+    <div><h3>What it can't do</h3><ul>
+      <li>It opens menus. It doesn't change any settings for you.</li>
+      <li>Samsung locks some menus to its own apps, so nobody else can make a shortcut to them.</li>
+      <li>A few icons stop one tap short, at the right spot in the menu above. The app tells you which.</li>
+      <li>It can't skip Android's question before a recording.</li>
+      <li>This is brand new. So far it's been tested on a simulated Galaxy, not on real ones, so you may run into bugs.</li>
+    </ul></div>
+  </div>
+</section>
+</main>
+
+<footer class="band dark">
+  <a class="get" href="MenuDeck.apk" download>Download for Android</a>
+  <p><a href="https://831builds.github.io/">More games and apps by 831Builds</a><br><a href="https://github.com/831builds/menudeck/issues">Report a problem</a></p>
+  <p class="small">Symbols are Google's <a href="https://github.com/google/material-design-icons">Material icons</a>, under the Apache License 2.0. MenuDeck isn't made or approved by Samsung or Google.</p>
+</footer>
+<script src="page.js?v=1"></script>
+</body>
+</html>
